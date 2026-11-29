@@ -1,5 +1,5 @@
 
-[![zmc0032](https://img.shields.io/badge/senli1073-github-blue?logo=github)](https://github.com/zmc0032)
+[![zmc0032](https://img.shields.io/badge/zmc0032-github-blue?logo=github)](https://github.com/zmc0032)
 
 He is a Ph.D. student in the School of Cyber Science and Engineering at Southeast University and a joint doctoral student at Nanyang Technological University. His research interests include AI security, trustworthy machine learning, and graph machine learning.
 
