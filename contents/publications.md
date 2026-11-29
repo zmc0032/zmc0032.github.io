@@ -14,4 +14,4 @@
 
 - Xingyuan Wang, <strong style="font-family: Arial, sans-serif; font-weight: 700;">Maochang Zhao</strong>, Sijia Feng, and Xuan Chen. [An image encryption scheme using bit-plane cross-diffusion and spatiotemporal chaos system with nonlinear perturbation](https://doi.org/10.1007/s00500-022-07706-4). *Soft Computing*, 2023. <strong style="font-family: Arial, sans-serif; font-weight: 700; color: #237A3B;">[CCF-C]</strong>
 
-- Xingyuan Wang and <strong style="font-family: Arial, sans-serif; font-weight: 700;">Maochang Zhao</strong>. [An image encryption algorithm based on hyperchaotic system and DNA coding](https://doi.org/10.1016/j.optlastec.2021.107316). *Optics & Laser Technology*, 2021. <strong style="font-family: Arial, sans-serif; font-weight: 700;">[JCR Q1 (Optics, 2025)]</strong>
+- Xingyuan Wang and <strong style="font-family: Arial, sans-serif; font-weight: 700;">Maochang Zhao</strong>. [An image encryption algorithm based on hyperchaotic system and DNA coding](https://doi.org/10.1016/j.optlastec.2021.107316). *Optics & Laser Technology*, 2021. <strong style="font-family: Arial, sans-serif; font-weight: 700;">[JCR Q1]</strong>
