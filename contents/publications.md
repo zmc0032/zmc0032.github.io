@@ -1,0 +1,1 @@
+**Maochang Zhao**, Jing Zhang, Chee Wei Tan, and Xuan Chen. [Towards Robust Graph Neural Networks through Multi-frequency Representation Learning](https://doi.org/10.1109/TCSS.2026.3757729). *IEEE Transactions on Computational Social Systems*, 2026.

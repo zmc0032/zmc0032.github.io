@@ -1,0 +1,24 @@
+title: Maochang Zhao | Academic Homepage
+page-top-title: Maochang Zhao
+top-section-bg-text: Robust Graph Learning
+backgrounds:
+  - static/assets/background/background_0.jpeg
+  - static/assets/background/background_1.jpeg
+background-interval-ms: 7000
+background-overlay: 0.52
+copyright-text: '&copy; Maochang Zhao 2026. All Rights Reserved.'
+github-link:
+  text: Github
+  href: https://github.com/zmc0032
+license-link:
+  text: License
+  href: https://github.com/zmc0032/zmc0032.github.io/blob/main/LICENSE
+sections:
+  - id: home
+    nav: HOME
+    title: Maochang Zhao
+    href: '#page-top' # Default to '#<id>' if not specified
+  - id: publications
+    nav: PUBLICATIONS
+    title: PUBLICATIONS
+    icon: bi-file-text-fill
