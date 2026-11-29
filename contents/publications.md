@@ -1,6 +1,6 @@
 **Maochang Zhao**, Jing Zhang, Chee Wei Tan, and Xuan Chen. [Towards Robust Graph Neural Networks through Multi-frequency Representation Learning](https://doi.org/10.1109/TCSS.2026.3757729). *IEEE Transactions on Computational Social Systems*, 2026. **[CCF-C]**
 
-**Maochang Zhao** and Jing Zhang. [Highly Imperceptible Black-Box Graph Injection Attacks with Reinforcement Learning](https://doi.org/10.1609/aaai.v39i12.33458). *Proceedings of the AAAI Conference on Artificial Intelligence*, 2025. **[CCF-A]**
+***Maochang Zhao*** and Jing Zhang. [Highly Imperceptible Black-Box Graph Injection Attacks with Reinforcement Learning](https://doi.org/10.1609/aaai.v39i12.33458). *Proceedings of the AAAI Conference on Artificial Intelligence*, 2025. <strong style="color: #C62828;">[CCF-A]</strong>
 
 Sijia Feng, **Maochang Zhao**, Zhaobin Liu, and Yuanyu Li. [A novel image encryption algorithm based on new one-dimensional chaos and DNA coding](https://doi.org/10.1007/s11042-024-19090-2). *Multimedia Tools and Applications*, 2024. **[CCF-C]**
 
