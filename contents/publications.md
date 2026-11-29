@@ -4,6 +4,8 @@
 
 ## Journal Articles
 
+- <strong style="font-family: Arial, sans-serif; font-weight: 700;">Maochang Zhao</strong>, Wan Zhang, Chee Wei Tan, and Jing Zhang. [TEANI: Towards More Controllable Black-Box Node Injection Attacks on Graph Neural Networks](https://doi.org/10.1109/TCSS.2026.3757729). *IEEE Transactions on Dependable and Secure Computing*, 2026. <strong style="font-family: Arial, sans-serif; font-weight: 700; color: #C62828;">[CCF-A]</strong>
+
 - <strong style="font-family: Arial, sans-serif; font-weight: 700;">Maochang Zhao</strong>, Jing Zhang, Chee Wei Tan, and Xuan Chen. [Towards Robust Graph Neural Networks through Multi-frequency Representation Learning](https://doi.org/10.1109/TCSS.2026.3757729). *IEEE Transactions on Computational Social Systems*, 2026. <strong style="font-family: Arial, sans-serif; font-weight: 700; color: #237A3B;">[CCF-C]</strong>
 
 <!--
