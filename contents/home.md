@@ -8,11 +8,11 @@ Email: <a href="mailto:mczhao@seu.edu.cn">mczhao[at]seu.edu.cn</a>
 
 #### Education
 
-Ph.D. in Cyber Security, Southeast University, 2023——Present
+Ph.D. in Cyber Security, Southeast University, 2023—Present
 
-Visiting Ph.D. Student, Nanyang Technological University, Singapore, 2025——2026
+Visiting Ph.D. Student, Nanyang Technological University, Singapore, 2025—2026
 
-M.S. in Computer Science and Technology, Dalian Maritime University, 2020—-2023
+M.S. in Computer Science and Technology, Dalian Maritime University, 2020—2023
 
 #### Research Interests
 
