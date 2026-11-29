@@ -1,6 +1,7 @@
 
 const content_dir = 'contents/'
 const config_file = 'config.yml'
+const contentVersion = document.currentScript ? new URL(document.currentScript.src).search : '';
 
 const allowedUrlProtocols = ['http:', 'https:', 'mailto:', 'tel:'];
 const configOnlyKeys = ['nav', 'sections', 'backgrounds', 'background-interval-ms', 'background-overlay'];
@@ -266,7 +267,7 @@ function typesetMath() {
 }
 
 function loadConfig() {
-    return fetch(content_dir + config_file)
+    return fetch(content_dir + config_file + contentVersion, { cache: 'no-cache' })
         .then(response => response.text())
         .then(text => jsyaml.load(text) || {})
         .catch(error => {
@@ -309,7 +310,7 @@ function getConfiguredSections(yml) {
 }
 
 function loadMarkdownSection(name) {
-    return fetch(content_dir + name + '.md')
+    return fetch(content_dir + name + '.md' + contentVersion, { cache: 'no-cache' })
         .then(response => response.text())
         .then(markdown => {
             const target = document.getElementById(name + '-md');
@@ -327,6 +328,8 @@ function loadMarkdownSection(name) {
 function markSiteReady() {
     document.body.classList.remove('site-loading');
     document.body.classList.add('site-ready');
+    const target = document.getElementById(window.location.hash.slice(1));
+    if (target) target.scrollIntoView();
 }
 
 window.addEventListener('DOMContentLoaded', event => {
