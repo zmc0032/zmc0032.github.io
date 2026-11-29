@@ -1,101 +1,49 @@
 <style>
-  .publication-list {
-    --group-gap: 28px;    /* 会议论文和期刊论文两组之间的距离 */
-    --paper-gap: 12px;    /* 同组内两篇论文之间的距离 */
-    --heading-gap: 10px;  /* 小标题到第一篇论文的距离 */
+  /* 小标题与第一篇论文之间留 10px */
+  #conference-papers,
+  #journal-articles {
+    margin-bottom: 10px;
   }
 
-  .publication-list h4 {
-    margin: 0 0 var(--heading-gap);
+  #conference-papers + ul,
+  #journal-articles + ul {
+    margin-top: 0;
   }
 
-  .publication-list ul {
-    margin: 0;
-    padding-left: 1.5em;
-    list-style-type: disc;
+  /* 会议论文与期刊论文之间留 28px */
+  #journal-articles {
+    margin-top: 28px;
   }
 
-  .publication-list li {
-    margin: 0;
+  /* 同组内相邻两篇论文之间留 12px */
+  #conference-papers + ul > li + li,
+  #journal-articles + ul > li + li {
+    margin-top: 12px;
+  }
+
+  /* 英文左对齐，避免姓名和标题里的单词间距被拉宽 */
+  #conference-papers + ul li,
+  #conference-papers + ul li p,
+  #journal-articles + ul li,
+  #journal-articles + ul li p {
     text-align: left;
-  }
-
-  .publication-list li + li {
-    margin-top: var(--paper-gap);
-  }
-
-  .publication-list ul + h4 {
-    margin-top: var(--group-gap);
-  }
-
-  .publication-list .author,
-  .publication-list .rank {
-    font-family: Arial, sans-serif;
-    font-weight: 700;
-  }
-
-  .publication-list .ccf-a {
-    color: #C62828;
-  }
-
-  .publication-list .ccf-c {
-    color: #237A3B;
   }
 </style>
 
-<div class="publication-list">
-  <h4>Conference Papers</h4>
-  <ul>
-    <li>
-      <strong class="author">Maochang Zhao</strong> and Jing Zhang.
-      <a href="https://doi.org/10.1609/aaai.v39i12.33458">Highly Imperceptible Black-Box Graph Injection Attacks with Reinforcement Learning</a>.
-      <em>Proceedings of the AAAI Conference on Artificial Intelligence</em>, 2025.
-      <strong class="rank ccf-a">[CCF-A]</strong>
-    </li>
-  </ul>
+#### Conference Papers
 
-  <h4>Journal Articles</h4>
-  <ul>
-    <li>
-      <strong class="author">Maochang Zhao</strong>, Jing Zhang, Chee Wei Tan, and Xuan Chen.
-      <a href="https://doi.org/10.1109/TCSS.2026.3757729">Towards Robust Graph Neural Networks through Multi-frequency Representation Learning</a>.
-      <em>IEEE Transactions on Computational Social Systems</em>, 2026.
-      <strong class="rank ccf-c">[CCF-C]</strong>
-    </li>
+- <strong style="font-family: Arial, sans-serif; font-weight: 700;">Maochang Zhao</strong> and Jing Zhang. [Highly Imperceptible Black-Box Graph Injection Attacks with Reinforcement Learning](https://doi.org/10.1609/aaai.v39i12.33458). *Proceedings of the AAAI Conference on Artificial Intelligence*, 2025. <strong style="font-family: Arial, sans-serif; font-weight: 700; color: #C62828;">[CCF-A]</strong>
 
-    <li>
-      Sijia Feng, <strong class="author">Maochang Zhao</strong>, Zhaobin Liu, and Yuanyu Li.
-      <a href="https://doi.org/10.1007/s11042-024-19090-2">A novel image encryption algorithm based on new one-dimensional chaos and DNA coding</a>.
-      <em>Multimedia Tools and Applications</em>, 2024.
-      <strong class="rank ccf-c">[CCF-C]</strong>
-    </li>
+#### Journal Articles
 
-    <li>
-      Xingyuan Wang and <strong class="author">Maochang Zhao</strong>.
-      <a href="https://doi.org/10.1007/s11042-023-16031-3">A new spatiotemporal chaos model and its application in bit-level image encryption</a>.
-      <em>Multimedia Tools and Applications</em>, 2024.
-      <strong class="rank ccf-c">[CCF-C]</strong>
-    </li>
+- <strong style="font-family: Arial, sans-serif; font-weight: 700;">Maochang Zhao</strong>, Jing Zhang, Chee Wei Tan, and Xuan Chen. [Towards Robust Graph Neural Networks through Multi-frequency Representation Learning](https://doi.org/10.1109/TCSS.2026.3757729). *IEEE Transactions on Computational Social Systems*, 2026. <strong style="font-family: Arial, sans-serif; font-weight: 700; color: #237A3B;">[CCF-C]</strong>
 
-    <li>
-      Xingyuan Wang, Xuan Chen, and <strong class="author">Maochang Zhao</strong>.
-      <a href="https://doi.org/10.1007/s11042-023-14674-w">A new two-dimensional sine-coupled-logistic map and its application in image encryption</a>.
-      <em>Multimedia Tools and Applications</em>, 2023.
-      <strong class="rank ccf-c">[CCF-C]</strong>
-    </li>
+- Sijia Feng, <strong style="font-family: Arial, sans-serif; font-weight: 700;">Maochang Zhao</strong>, Zhaobin Liu, and Yuanyu Li. [A novel image encryption algorithm based on new one-dimensional chaos and DNA coding](https://doi.org/10.1007/s11042-024-19090-2). *Multimedia Tools and Applications*, 2024. <strong style="font-family: Arial, sans-serif; font-weight: 700; color: #237A3B;">[CCF-C]</strong>
 
-    <li>
-      Xingyuan Wang, <strong class="author">Maochang Zhao</strong>, Sijia Feng, and Xuan Chen.
-      <a href="https://doi.org/10.1007/s00500-022-07706-4">An image encryption scheme using bit-plane cross-diffusion and spatiotemporal chaos system with nonlinear perturbation</a>.
-      <em>Soft Computing</em>, 2023.
-      <strong class="rank ccf-c">[CCF-C]</strong>
-    </li>
+- Xingyuan Wang and <strong style="font-family: Arial, sans-serif; font-weight: 700;">Maochang Zhao</strong>. [A new spatiotemporal chaos model and its application in bit-level image encryption](https://doi.org/10.1007/s11042-023-16031-3). *Multimedia Tools and Applications*, 2024. <strong style="font-family: Arial, sans-serif; font-weight: 700; color: #237A3B;">[CCF-C]</strong>
 
-    <li>
-      Xingyuan Wang and <strong class="author">Maochang Zhao</strong>.
-      <a href="https://doi.org/10.1016/j.optlastec.2021.107316">An image encryption algorithm based on hyperchaotic system and DNA coding</a>.
-      <em>Optics &amp; Laser Technology</em>, 2021.
-      <strong class="rank">[JCR Q1 (Optics, 2025)]</strong>
-    </li>
-  </ul>
-</div>
+- Xingyuan Wang, Xuan Chen, and <strong style="font-family: Arial, sans-serif; font-weight: 700;">Maochang Zhao</strong>. [A new two-dimensional sine-coupled-logistic map and its application in image encryption](https://doi.org/10.1007/s11042-023-14674-w). *Multimedia Tools and Applications*, 2023. <strong style="font-family: Arial, sans-serif; font-weight: 700; color: #237A3B;">[CCF-C]</strong>
+
+- Xingyuan Wang, <strong style="font-family: Arial, sans-serif; font-weight: 700;">Maochang Zhao</strong>, Sijia Feng, and Xuan Chen. [An image encryption scheme using bit-plane cross-diffusion and spatiotemporal chaos system with nonlinear perturbation](https://doi.org/10.1007/s00500-022-07706-4). *Soft Computing*, 2023. <strong style="font-family: Arial, sans-serif; font-weight: 700; color: #237A3B;">[CCF-C]</strong>
+
+- Xingyuan Wang and <strong style="font-family: Arial, sans-serif; font-weight: 700;">Maochang Zhao</strong>. [An image encryption algorithm based on hyperchaotic system and DNA coding](https://doi.org/10.1016/j.optlastec.2021.107316). *Optics & Laser Technology*, 2021. <strong style="font-family: Arial, sans-serif; font-weight: 700;">[JCR Q1 (Optics, 2025)]</strong>
