@@ -6,6 +6,7 @@
 
 - <strong style="font-family: Arial, sans-serif; font-weight: 700;">Maochang Zhao</strong>, Jing Zhang, Chee Wei Tan, and Xuan Chen. [Towards Robust Graph Neural Networks through Multi-frequency Representation Learning](https://doi.org/10.1109/TCSS.2026.3757729). *IEEE Transactions on Computational Social Systems*, 2026. <strong style="font-family: Arial, sans-serif; font-weight: 700; color: #237A3B;">[CCF-C]</strong>
 
+<!--
 - Sijia Feng, <strong style="font-family: Arial, sans-serif; font-weight: 700;">Maochang Zhao</strong>, Zhaobin Liu, and Yuanyu Li. [A novel image encryption algorithm based on new one-dimensional chaos and DNA coding](https://doi.org/10.1007/s11042-024-19090-2). *Multimedia Tools and Applications*, 2024. <strong style="font-family: Arial, sans-serif; font-weight: 700; color: #237A3B;">[CCF-C]</strong>
 
 - Xingyuan Wang and <strong style="font-family: Arial, sans-serif; font-weight: 700;">Maochang Zhao</strong>. [A new spatiotemporal chaos model and its application in bit-level image encryption](https://doi.org/10.1007/s11042-023-16031-3). *Multimedia Tools and Applications*, 2024. <strong style="font-family: Arial, sans-serif; font-weight: 700; color: #237A3B;">[CCF-C]</strong>
@@ -14,8 +15,7 @@
 
 - Xingyuan Wang, <strong style="font-family: Arial, sans-serif; font-weight: 700;">Maochang Zhao</strong>, Sijia Feng, and Xuan Chen. [An image encryption scheme using bit-plane cross-diffusion and spatiotemporal chaos system with nonlinear perturbation](https://doi.org/10.1007/s00500-022-07706-4). *Soft Computing*, 2023. <strong style="font-family: Arial, sans-serif; font-weight: 700; color: #237A3B;">[CCF-C]</strong>
 
-- Xingyuan Wang, <strong style="font-family: Arial, sans-serif; font-weight: 700;">Maochang Zhao</strong>, Sijia Feng, and Xuan Chen. [An image encryption scheme using bit-plane cross-diffusion and spatiotemporal chaos system with nonlinear perturbation](https://doi.org/10.1007/s00500-022-07706-4). *Soft Computing*, 2023. <strong style="font-family: Arial, sans-serif; font-weight: 700; color: #A66B00;">[CCF-C]</strong>
-
-<!--
 - Xingyuan Wang and <strong style="font-family: Arial, sans-serif; font-weight: 700;">Maochang Zhao</strong>. [An image encryption algorithm based on hyperchaotic system and DNA coding](https://doi.org/10.1016/j.optlastec.2021.107316). *Optics & Laser Technology*, 2021. <strong style="font-family: Arial, sans-serif; font-weight: 700;">[JCR Q1]</strong>
+
+CCFB #A66B00
 -->
