@@ -1,7 +1,7 @@
-## Conference Papers
+### Conference Papers
 
 - <strong style="font-family: Arial, sans-serif; font-weight: 700; color: #C62828;">[CCF-A]</strong> <strong style="font-family: Arial, sans-serif; font-weight: 700;">Maochang Zhao</strong> and Jing Zhang. [Highly Imperceptible Black-Box Graph Injection Attacks with Reinforcement Learning](https://doi.org/10.1609/aaai.v39i12.33458). *Proceedings of the AAAI Conference on Artificial Intelligence*, 2025.
-## Journal Articles
+### Journal Articles
 
 <!--- <strong style="font-family: Arial, sans-serif; font-weight: 700; color: #C62828;">[CCF-A]</strong> <strong style="font-family: Arial, sans-serif; font-weight: 700;">Maochang Zhao</strong>, Wan Zhang, Chee Wei Tan, and Jing Zhang. [TEANI: Towards More Controllable Black-Box Node Injection Attacks on Graph Neural Networks](https://doi.org/10.1109/TCSS.2026.3757729). *IEEE Transactions on Dependable and Secure Computing*, 2026. -->
 
