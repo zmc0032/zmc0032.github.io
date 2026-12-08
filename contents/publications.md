@@ -1,6 +1,6 @@
 ### Conference Papers
 
-- <strong style="font-family: Arial, sans-serif; font-weight: 700; color: #237A3B;">[CCF-C]</strong> Xuan Chen, Jie Huang, Yizhun Zhang, Sirui Zhou, Chunyang Qi, and <strong style="font-family: Arial, sans-serif; font-weight: 700;">Maochang Zhao</strong>. LTFNet: A Lightweight Time-Frequency Network for AI-Generated Video Detection. *IEEE Global Communications Conference (GLOBECOM)*, Macau, China, 2026.
+- <strong style="font-family: Arial, sans-serif; font-weight: 700; color: #237A3B;">[CCF-C]</strong> Xuan Chen, Jie Huang, Yizhun Zhang, Sirui Zhou, Chunyang Qi, and <strong style="font-family: Arial, sans-serif; font-weight: 700;">Maochang Zhao</strong>. [LTFNet: A Lightweight Time-Frequency Network for AI-Generated Video Detection](https://10.1109/IJCB69177.2026.11800933). *IEEE Global Communications Conference (GLOBECOM)*, Macau, China, 2026.
 
 - <strong style="font-family: Arial, sans-serif; font-weight: 700; color: #237A3B;">[CCF-C]</strong> Xuan Chen, Jie Huang, Yizhun Zhang, Sirui Zhou, Chunyang Qi, and <strong style="font-family: Arial, sans-serif; font-weight: 700;">Maochang Zhao</strong>. TGCNet: A Texture-Geometric Collaborative Network for Detecting AI-Generated Videos. *IEEE/IAPR International Joint Conference on Biometrics (IJCB)*, Rome, Italy, 2026.
 
