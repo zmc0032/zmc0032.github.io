@@ -1,10 +1,10 @@
 ### Conference Papers
 
-- <strong style="font-family: Arial, sans-serif; font-weight: 700; color: #237A3B;">[CCF-C]</strong> Xuan Chen, Jie Huang, Yizhun Zhang, Sirui Zhou, Chunyang Qi, and <strong style="font-family: Arial, sans-serif; font-weight: 700;">Maochang Zhao</strong>. [LTFNet: A Lightweight Time-Frequency Network for AI-Generated Video Detection](https://doi.org/10.1109/IJCB69177.2026.11800933). *IEEE Global Communications Conference (GLOBECOM-2026)*, Macau, China, 2026.
+- <strong style="font-family: Arial, sans-serif; font-weight: 700; color: #237A3B;">[CCF-C]</strong> Xuan Chen, Jie Huang, Yizhun Zhang, Sirui Zhou, Chunyang Qi, and <strong style="font-family: Arial, sans-serif; font-weight: 700;">Maochang Zhao</strong>. [LTFNet: A Lightweight Time-Frequency Network for AI-Generated Video Detection](https://doi.org/10.1109/IJCB69177.2026.11800933). *IEEE Global Communications Conference*, Macau, China, 2026.
 
-- <strong style="font-family: Arial, sans-serif; font-weight: 700; color: #237A3B;">[CCF-C]</strong> Xuan Chen, Jie Huang, Yizhun Zhang, Sirui Zhou, Chunyang Qi, and <strong style="font-family: Arial, sans-serif; font-weight: 700;">Maochang Zhao</strong>. [TGCNet: A Texture-Geometric Collaborative Network for Detecting AI-Generated Videos](https://doi.org/10.1109/IJCB69177.2026.11800933). *IEEE/IAPR International Joint Conference on Biometrics (IJCB-2026)*, Rome, Italy, 2026.
+- <strong style="font-family: Arial, sans-serif; font-weight: 700; color: #237A3B;">[CCF-C]</strong> Xuan Chen, Jie Huang, Yizhun Zhang, Sirui Zhou, Chunyang Qi, and <strong style="font-family: Arial, sans-serif; font-weight: 700;">Maochang Zhao</strong>. [TGCNet: A Texture-Geometric Collaborative Network for Detecting AI-Generated Videos](https://doi.org/10.1109/IJCB69177.2026.11800933). *IEEE/IAPR International Joint Conference on Biometrics*, Rome, Italy, 2026.
 
-- <strong style="font-family: Arial, sans-serif; font-weight: 700; color: #C62828;">[CCF-A]</strong> <strong style="font-family: Arial, sans-serif; font-weight: 700;">Maochang Zhao</strong> and Jing Zhang. [Highly Imperceptible Black-Box Graph Injection Attacks with Reinforcement Learning](https://doi.org/10.1609/aaai.v39i12.33458). *AAAI Conference on Artificial Intelligence (AAAI-2025)*, Philadelphia, USA, 2025.
+- <strong style="font-family: Arial, sans-serif; font-weight: 700; color: #C62828;">[CCF-A]</strong> <strong style="font-family: Arial, sans-serif; font-weight: 700;">Maochang Zhao</strong> and Jing Zhang. [Highly Imperceptible Black-Box Graph Injection Attacks with Reinforcement Learning](https://doi.org/10.1609/aaai.v39i12.33458). *AAAI Conference on Artificial Intelligence*, Philadelphia, USA, 2025.
 
 ### Journal Articles
 
